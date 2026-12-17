@@ -92,6 +92,5 @@ Menu Options
 
 This project was developed for the **Computer Science Project (CSEMCSPCSP01)** at **IU International University of Applied Sciences**.
 
-* **Nmae:** Suprit Somashekaraiah
-* **Matriculation Number:** 4250964
+* **Name:** Suprit Somashekaraiah
 * **Date:** December 2025
